@@ -1,0 +1,17 @@
+2025-09-25 20:52:16,826 - detect - INFO - Directorios configurados correctamente
+2025-09-25 20:52:16,860 - detect - INFO - Base de datos configurada correctamente
+2025-09-25 20:52:17,239 - detect - INFO - Modelo YOLO cargado correctamente
+2025-09-25 20:52:17,242 - easyocr.easyocr - WARNING - Using CPU. Note: This module is much faster with a GPU.
+2025-09-25 20:52:28,545 - detect - INFO - Modelo OCR cargado correctamente
+2025-09-25 20:52:44,051 - __main__ - INFO - Cámara inicializada: 1280x720 @ 30fps
+2025-09-25 20:52:44,055 - __main__ - INFO - Iniciando captura de placas...
+2025-09-25 20:52:44,056 - __main__ - INFO - Intervalo de captura: 3 segundos
+2025-09-25 20:52:44,056 - __main__ - INFO - Presiona Ctrl+C para detener
+2025-09-25 20:52:44,881 - __main__ - INFO - Procesando frame 1...
+2025-09-25 20:53:27,943 - __main__ - INFO - No se detectaron placas en frame 1
+2025-09-25 20:53:28,242 - __main__ - INFO - Procesando frame 2...
+2025-09-25 20:54:09,746 - __main__ - INFO - Señal 2 recibida. Cerrando aplicación...
+2025-09-25 20:54:10,106 - __main__ - INFO - Cámara liberada
+2025-09-25 20:54:10,120 - __main__ - INFO - Ventanas cerradas
+2025-09-25 20:54:10,137 - __main__ - INFO - Cámara liberada
+2025-09-25 20:54:10,147 - __main__ - INFO - Ventanas cerradas

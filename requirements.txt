@@ -1,0 +1,38 @@
+# Requisitos del Sistema de Detección de Placas Vehiculares
+
+# Visión por computadora y detección de objetos
+opencv-python>=4.8.0
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# OCR (Reconocimiento Óptico de Caracteres)
+easyocr>=1.7.0
+Pillow>=10.0.0
+
+# Generación de PDFs
+fpdf2>=2.7.0
+
+# Base de datos
+sqlite3  # Incluido en Python estándar
+
+# Análisis de datos y visualización
+pandas>=2.0.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+
+# Utilidades del sistema
+psutil>=5.9.0
+
+# Logging y configuración
+python-dotenv>=1.0.0
+
+# Desarrollo y testing (opcional)
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Dependencias adicionales para mejor rendimiento
+# Descomenta si tienes GPU NVIDIA disponible
+# torch-audio>=2.0.0+cu118
+# torchaudio>=2.0.0+cu118

@@ -1,0 +1,12 @@
+# Ignorar imágenes y facturas
+data/raw/
+data/processed/
+invoices/
+
+# Ignorar base de datos local
+db.sqlite
+
+# Ignorar entornos virtuales
+venv/
+__pycache__/
+*.pyc
