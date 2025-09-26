@@ -361,5 +361,3 @@ Para soporte técnico:
 - **FPDF**: Olivier Plathey
 
 ---
-
-**Desarrollado con ❤️ para la detección inteligente de placas vehiculares**
